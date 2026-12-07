@@ -1,0 +1,1 @@
+{ "name": "FenglerUp", "short_name": "FenglerUp", "start_url": "/", "display": "standalone", "background_color": "#0f1017", "theme_color": "#5b5bf0", "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }
